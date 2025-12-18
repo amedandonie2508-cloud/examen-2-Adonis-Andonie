@@ -1,0 +1,153 @@
+<!doctype html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Food Order - Menu</title>
+	<link href="css/framework7.bundle.min.css" rel="stylesheet">
+	<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+	<link href="css/miestilo.css" rel="stylesheet">
+</head>
+<body>
+	<div id="app">
+		<section class="panel panel-left panel-cover">
+			<div class="block">
+				<div class="text-align-center">
+					<img src="https://via.placeholder.com/80" alt="Avatar" class="avatar" style="border-radius: 50%; width: 80px; height: 80px;">
+					<h4>Braxton Stark</h4>
+					<p style="color: gray;">braxton@example.com</p>
+				</div>
+				<div class="list links-list">
+					<ul>
+						<li><a href="/home/" class="item-link item-content">
+							<i class="material-icons">home</i>
+							<div class="item-inner">
+								<div class="item-title">Home</div>
+							</div>
+						</a></li>
+						<li><a href="/categories/" class="item-link item-content">
+							<i class="material-icons">category</i>
+							<div class="item-inner">
+								<div class="item-title">Categories</div>
+							</div>
+						</a></li>
+						<li><a href="/menu/" class="item-link item-content">
+							<i class="material-icons">restaurant_menu</i>
+							<div class="item-inner">
+								<div class="item-title">Menu</div>
+							</div>
+						</a></li>
+						<li><a href="#" class="item-link item-content">
+							<i class="material-icons">favorite</i>
+							<div class="item-inner">
+								<div class="item-title">Favorites</div>
+							</div>
+						</a></li>
+						<li><a href="#" class="item-link item-content">
+							<i class="material-icons">receipt</i>
+							<div class="item-inner">
+								<div class="item-title">My Orders</div>
+							</div>
+						</a></li>
+					</ul>
+				</div>
+			</div>
+		</section>
+
+		<div class="view view-main view-init">
+			<section data-name="categories" class="page">
+			  
+			  	<nav class="navbar">
+					<div class="navbar-bg"></div>
+						<div class="navbar-inner">
+							<div class="left">
+								<a href="/home/" class="link">
+									<i class="material-icons">arrow_back</i>
+								</a>
+							</div>
+						<div class="title">Categories</div>
+						<div class="right">
+							<a href="#" class="link panel-open" data-panel="left">
+								<i class="material-icons">menu</i>
+							</a>
+						</div>
+					</div>
+			  </nav>
+			  <section class="page-content">
+				<div class="list media-list">
+					<ul>
+						<li>
+							<a href="#" class="item-link item-content">
+								<div class="item-media">
+									<img src="img/hamburguesa.jpg" width="200px" height="auto" alt="Hamburger" style="border-radius: 50%;">
+								</div>
+								<div class="item-inner">
+									<div class="item-title-row">
+										<div class="item-title">Hamburger</div>
+									</div>
+									<div class="item-subtitle">$6.70</div>
+								</div>
+								<i class="material-icons" style="color: red;">add</i>
+							</a>
+						</li>
+						<li>
+							<a href="#" class="item-link item-content">
+								<div class="item-media">
+									<img src="img/pizza.jpg" width="200px" height="auto" alt="Pizzas" style="border-radius: 50%;">
+								</div>
+								<div class="item-inner">
+									<div class="item-title-row">
+										<div class="item-title">Pizzas</div>
+									</div>
+								</div>
+								<i class="material-icons" style="color: red;">add</i>
+							</a>
+						</li>
+						<li>
+							<a href="#" class="item-link item-content">
+								<div class="item-media">
+									<img src="img/donas.jpg" width="200px" height="auto" alt="Donuts" style="border-radius: 50%;">
+								</div>
+								<div class="item-inner">
+									<div class="item-title-row">
+										<div class="item-title">Donuts</div>
+									</div>
+								</div>
+								<i class="material-icons" style="color: red;">add</i>
+							</a>
+						</li>
+						<li>
+							<a href="#" class="item-link item-content">
+								<div class="item-media">
+									<img src="img/hamburguesa.jpg" width="200px" height="auto" alt="Big Mac Bacon" style="border-radius: 50%;">
+								</div>
+								<div class="item-inner">
+									<div class="item-title-row">
+										<div class="item-title">Big Mac Bacon</div>
+									</div>
+									<div class="item-subtitle">Hamburger</div>
+									<div class="item-text">$7.90</div>
+								</div>
+								<i class="material-icons" style="color: red;">add</i>
+							</a>
+						</li>
+					</ul>
+				</div>
+			  </section> 
+
+			</section>
+			<div class="toolbar toolbar-bottom">
+				<div class="toolbar-inner">
+				  <a href="/home/" class="link tab-link"><i class="material-icons">home</i></a>
+				  <a href="#" class="link tab-link"><i class="material-icons">favorite</i></a>
+				  <a href="/categories/" class="link tab-link"><i class="material-icons">shopping_bag</i></a>
+				  <a href="#" class="link tab-link"><i class="material-icons">notifications</i></a>
+				  <a href="#" class="link tab-link"><i class="material-icons">person</i></a>
+				</div>
+			</div>
+		</div>
+	</div>
+	<script src="js/framework7.bundle.min.js"></script>
+	<script src="js/app.js"></script>
+</body>
+</html>

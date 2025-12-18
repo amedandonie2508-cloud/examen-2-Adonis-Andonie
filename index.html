@@ -1,0 +1,152 @@
+<!doctype html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Food Order</title>
+	<link href="css/framework7.bundle.min.css" rel="stylesheet">
+	<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+	<link href="css/miestilo.css" rel="stylesheet">
+</head>
+<body>
+	<div id="app">	
+		
+		<section class="panel panel-left panel-cover">
+			<div class="block">
+				<div class="text-align-center">
+					<img src="img/pizza.jpg" alt="Avatar" class="avatar" style="border-radius: 50%; width: 80px; height: 80px;">
+					<h4>Adonis Andonie 12141105</h4>
+					<p style="color: gray;">name@example.com</p>
+				</div>
+				<div class="list links-list">
+					<ul>
+						<li><a href="/home/" class="item-link item-content">
+							<i class="material-icons">home</i>
+							<div class="item-inner">
+								<div class="item-title">Home</div>
+							</div>
+						</a></li>
+						<li><a href="/categories/" class="item-link item-content">
+							<i class="material-icons">category</i>
+							<div class="item-inner">
+								<div class="item-title">Categories</div>
+							</div>
+						</a></li>
+						<li><a href="#" class="item-link item-content">
+							<i class="material-icons">favorite</i>
+							<div class="item-inner">
+								<div class="item-title">Favorites</div>
+							</div>
+						</a></li>
+						<li><a href="#" class="item-link item-content">
+							<i class="material-icons">receipt</i>
+							<div class="item-inner">
+								<div class="item-title">My Orders</div>
+							</div>
+						</a></li>
+					</ul>
+				</div>
+			</div>
+		</section>
+
+		<div class="view view-main view-init">
+			<section data-name="home" class="page">
+			  
+			  	<nav class="navbar">
+					<div class="navbar-bg"></div>
+						<div class="navbar-inner">
+							<div class="left">
+								<a href="#" class="link panel-open" data-panel="left">
+									<i class="material-icons">menu</i>
+								</a>
+							</div>
+						<div class="title">Food Order</div>
+						<div class="right">
+							<i class="material-icons">account_circle</i>
+						</div>
+					</div>
+			  </nav>
+			  <section class="page-content">
+				<div class="block">
+					<div class="block-title" style="display: flex; justify-content: space-between;">
+						<span>Popular Item</span>
+						<a href="#" style="color: gray;">See all</a>
+					</div>
+					<div class="row">
+						<div class="col-50">
+							<div class="card" style="border-radius: 10px; box-shadow: 0 2px 4px rgba(0,0,0,0.1);">
+								<div class="card-content">
+									<img src="img/hamburguesa.jpg" alt="Beef Burger" style="width: 100%; border-radius: 10px;">
+									<h4>Beef Burger</h4>
+									<p>Cheesy Mozarella</p>
+									<div style="display: flex; justify-content: space-between; align-items: center;">
+										<span>$7.90</span>
+										<i class="material-icons" style="color: red;">add</i>
+									</div>
+								</div>
+							</div>
+						</div>
+						<div class="col-50">
+							<div class="card" style="border-radius: 10px; box-shadow: 0 2px 4px rgba(0,0,0,0.1);">
+								<div class="card-content">
+									<img src="img/hamburguesa.jpg" alt="Big Mac" style="width: 100%; border-radius: 10px;">
+									<h4>Big Mac</h4>
+									<p>Classic Burger</p>
+									<div style="display: flex; justify-content: space-between; align-items: center;">
+										<span>$8.50</span>
+										<i class="material-icons" style="color: red;">add</i>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+				<div class="block">
+					<div class="card" style="background-color: #f5f5dc; border-radius: 10px;">
+						<div class="card-content" style="display: flex; align-items: center;">
+							<div style="flex: 1;">
+								<h3 style="color: red;">Free Pizza</h3>
+								<p style="color: red;">1 + 1 = 1</p>
+								<button class="button button-fill color-red">Order Now</button>
+							</div>
+							<img src="img/pizza.jpg" alt="Pizza" style="width: 100px; border-radius: 10px;">
+						</div>
+					</div>
+				</div>
+				<div class="block">
+					<div class="block-title" style="display: flex; justify-content: space-between;">
+						<span>Recommend Item</span>
+						<a href="#" style="color: gray;">See all</a>
+					</div>
+					<div class="card" style="border-radius: 10px; box-shadow: 0 2px 4px rgba(0,0,0,0.1);">
+						<div class="card-content" style="display: flex;">
+							<img src="img/pizza.jpg" alt="Apple Pie" style="width: 80px; border-radius: 10px; margin-right: 10px;">
+							<div style="flex: 1;">
+								<h4>Apple Pie</h4>
+								<p>Dessert</p>
+								<div style="display: flex; justify-content: space-between; align-items: center;">
+									<span>$4.70</span>
+									<i class="material-icons" style="color: red;">add</i>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			  </section> 
+
+			</section> 
+			<div class="toolbar toolbar-bottom ">
+				<div class="toolbar-inner">
+				  <a href="/home/" class="link tab-link tab-link-active"><i class="material-icons">home</i></a>
+				  <a href="#" class="link tab-link"><i class="material-icons">favorite</i></a>
+				  <a href="/categories/" class="link tab-link"><i class="material-icons">shopping_bag</i></a>
+				  <a href="#" class="link tab-link"><i class="material-icons">notifications</i></a>
+				  <a href="#" class="link tab-link"><i class="material-icons">person</i></a>
+				</div>
+			</div>
+		</div>
+	</div>
+	<script src="js/framework7.bundle.min.js"></script>
+	<script src="js/app.js"></script>
+</body>
+</html>

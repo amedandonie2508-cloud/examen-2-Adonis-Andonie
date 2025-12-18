@@ -1,0 +1,22 @@
+
+
+.avatar {
+    margin: 20px auto;
+}
+
+.panel .list .item-link {
+    padding: 15px;
+}
+
+.toolbar .tab-link-active {
+    color: #ff0000;
+}
+
+.card {
+    margin: 10px 0;
+}
+
+.block-title {
+    font-weight: bold;
+    margin-bottom: 10px;
+}
